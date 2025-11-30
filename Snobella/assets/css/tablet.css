@@ -1,0 +1,212 @@
+
+
+@media (max-width: 1024px) {
+    
+/* header hissse responsiv */
+    .container {
+        width: 96%; 
+        max-width: 960px; 
+        padding: 0 10px; 
+    }
+
+
+    
+    .navbottom_top {
+        gap: 20px; 
+    }
+
+ 
+    .nvbt_tp1 {
+        flex-grow: 1; 
+        gap: 20px; 
+        flex-shrink: 1;
+    }
+    
+    .nav_title h1 {
+        flex-shrink: 0;
+    }
+
+ 
+    .nav_search {
+        max-width: 300px; 
+        flex-grow: 1; 
+    }
+
+
+    .nav_top {
+        gap: 10px; 
+        flex-shrink: 0; 
+        font-size: 12px;
+    }
+    
+ 
+    .sign-up p, .wishlist p, .basket p {
+        font-size: 12px; 
+    }
+
+   
+    .navbottom_bottom {
+        gap: 15px; 
+        overflow-x: auto; 
+        white-space: nowrap; 
+        padding-bottom: 5px;
+    }
+    
+
+    .content_area {
+        gap: 20px; 
+    }
+
+    .info h2 {
+        font-size: 32px; 
+    }
+    
+
+    .pimage_area {
+        max-width: 400px; 
+    }
+    
+
+    
+    .lastnav_area {
+        gap: 10px; 
+        flex-wrap: wrap;
+    }
+    
+    
+    .lastnav_area button {
+        flex-basis: 48%; 
+        padding: 10px 0;
+        justify-content: flex-start; 
+    }
+    
+    .lastnav_area button p {
+        font-size: 14px; 
+    }
+
+    /* main hisse responsiv */
+    #main_area {
+        gap: 64px; 
+    }
+    
+
+    #mainhead_area {
+        padding: 40px 0;
+    }
+    
+  
+    .mainheadenter {
+        padding-right: 40px; 
+    }
+
+
+    .scroll_arrow {
+        right: 16px; 
+    }
+
+
+    .rectangle {
+        width: 200px; 
+        height: 120px;
+    }
+
+    .rc_content {
+    
+        font-size: 16px;
+        padding: 16px 10px 0 16px;
+    }
+
+    .rc_image img,
+    .rc_image1 img {
+
+        width: 120px; 
+        height: 115px;
+    }
+    
+
+    
+    .herohead_area h3 {
+       
+        font-size: 24px;
+    }
+    
+    
+    .maincards_area {
+        padding: 0 16px; 
+    }
+
+    .arrowicon1 {
+        left: 0; 
+    }
+    
+    .arrowicon2 {
+        right: 0; 
+    }
+
+   
+}
+
+ /* footer hisse responsiv */
+
+@media (max-width: 1199px) and (min-width: 769px) {
+    
+  
+    .footer-main {
+       
+        gap: 100px; 
+    }
+    
+    .footer-links {
+       
+        gap: 15px;
+    }
+}
+
+@media (max-width: 992px) and (min-width: 769px) {
+    
+  
+    .footer-logo {
+        font-size: 30px;
+    }
+    
+   
+    .footer-main {
+       
+        gap: 50px; 
+    }
+    
+    .footer-about {
+        max-width: 280px;
+    }
+
+    .footer-links {
+     
+        max-width: none; 
+        gap: 30px; 
+    }
+    
+    
+    .nav_search1 {
+        max-width: 400px; 
+    }
+}
+
+@media (max-width: 992px) and (min-width: 769px) {
+    
+    .cardsandcatagory_area {
+        gap: 30px; 
+    }
+    
+    .left_area {
+        max-width: 250px; 
+    }
+    
+    .right_area {
+        gap: 15px; 
+    }
+    
+    .shopcard {
+        /* 3 kart yan-yana */
+        width: calc(33.33% - 10px); 
+    }
+}
